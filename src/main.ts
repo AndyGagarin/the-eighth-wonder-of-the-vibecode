@@ -1,3 +1,4 @@
+import boxImage from './assets/box.png';
 import './style.css';
 import { initializeApp } from 'firebase/app';
 import {
@@ -75,7 +76,7 @@ appRoot.innerHTML = `
       <div class="particle-layer" id="particle-layer" aria-hidden="true"></div>
       <div class="box-hit-area" id="box-hit-area" role="button" tabindex="0" aria-label="Зажми коробку, чтобы отправить респект. Коротко нажми, чтобы ударить">
         <div class="box-shadow"></div>
-        <img class="box-character" id="box-character" src="box.png" alt="" draggable="false" />
+        <img class="box-character" id="box-character" src="${boxImage}" alt="" draggable="false" />
         <div class="touch-ripple" id="touch-ripple"></div>
       </div>
       <div class="interaction-hint" id="interaction-hint">Зажми коробку</div>
